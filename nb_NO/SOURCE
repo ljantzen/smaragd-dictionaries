@@ -1,0 +1,13 @@
+Original source: https://github.com/JetBrains/hunspell-dictionaries/tree/d333eb4b532941468e9edaa7658cefaf4606714f/no
+Publisher: no.speling.org (per that directory's description.xml)
+Pinned commit: d333eb4b532941468e9edaa7658cefaf4606714f
+
+Files: no/nb_NO.aff -> nb_NO.aff, no/nb_NO.dic -> nb_NO.dic (renamed on import only, byte content unchanged)
+
+License: GPL-2.0-only -- LICENSE in this directory is the verbatim GNU GPL v2 license text from the upstream COPYING file. No per-file "or any later version" grant was found anywhere in the upstream directory (also independently corroborated: the wooorm/dictionaries project classifies its own nb package as plain "GPL-2.0", not "-or-later", in its package.json). Redistributed here as a genuinely separate, unmodified data file under GPLv2's own "mere aggregation" allowance (GPLv2 section on aggregation with a volume of a storage or distribution medium) -- not combined or linked into smaragd's own GPL-3.0-or-later source or binary.
+
+Copyright: Not explicitly stated in the upstream files beyond "The spell-norwegian project" / no.speling.org (publisher, per description.xml); nb_NO.aff carries an inline comment crediting Arno Teigseth for a specific rule addition dated 20 Oct 2010.
+
+Modifications: None -- byte-identical to upstream at the pinned commit (see sha256 in the smaragd repo's dictionaries/catalog.json: https://github.com/ljantzen/smaragd/blob/main/dictionaries/catalog.json).
+
+Reviewed: 2026-08-12

@@ -1,0 +1,18 @@
+See README.md in this directory for the current story: this repo hosts real,
+individually reviewed Hunspell dictionaries (each in its own
+`<language_code>/` subdirectory, with its own `LICENSE` and `SOURCE`), pinned
+to an exact upstream commit and redistributed here as independent, unmodified
+data files — not compiled or linked into smaragd's own GPL-3.0-or-later
+source or binary, or into anything else. `catalog.json` in the smaragd repo
+is the machine-readable index of the same facts; smaragd's `src/spellcheck.rs`
+reads it to drive Settings > Spell Check > Dictionaries.
+
+This directory used to live inside the smaragd repo itself
+(`dictionaries/<language_code>/`); it moved to its own repo so the main
+smaragd repository doesn't have to carry several dozen megabytes of
+third-party word lists it never compiles or links against.
+
+See `nb_NO/SOURCE` for why redistributing that dictionary here, as a
+genuinely separate file, is fine even though its own license
+(GPL-2.0-only) would be a real problem if it were ever combined or linked
+into smaragd's own binary.
