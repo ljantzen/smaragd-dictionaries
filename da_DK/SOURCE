@@ -1,0 +1,16 @@
+Original source: https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/da
+Upstream npm package: dictionary-da (part of the wooorm/dictionaries project, which normalizes/packages Hunspell dictionaries from various upstream sources)
+Further upstream: Stavekontrolden (Foreningen for frit tilgængelige sprogværktøjer), http://www.stavekontrolden.dk, based on data from Det Danske Sprog- og Litteraturselskab
+Pinned commit: 8cfea406b505e4d7df52d5a19bce525df98c54ab
+
+Files: index.aff -> da_DK.aff, index.dic -> da_DK.dic (renamed on import only, byte content otherwise unchanged -- see Modifications below for the one exception)
+
+License: (GPL-2.0 OR LGPL-2.1 OR MPL-1.1), per wooorm/dictionaries' own package.json SPDX expression -- corroborated directly by this dictionary's own bundled LICENSE text, which lists exactly the same three options. Freely selectable, same triple-disjunctive pattern as es_ES/pt_PT in this catalog. Recorded here as GPL-2.0-only (no "or later" stated for the GPL option specifically) -- redistributed as a genuinely separate, unmodified (see below) data file under GPLv2's own mere-aggregation allowance, same reasoning as nb_NO/nn_NO/pt_PT, though LGPL-2.1 or MPL-1.1 would sidestep that question entirely if ever preferred.
+
+Copyright: Copyright (C) 2020 Foreningen for frit tilgængelige sprogværktøjer. Full text in LICENSE.
+
+Modifications: Four dictionary entries out of index.dic's original 173,515 fail to parse under Hunspell's own /-as-flag-separator syntax -- an upstream data bug in Stavekontrolden's own release, confirmed still present in their latest upstream release (2.8.116, checked directly at
+https://github.com/jeppebundsgaard/stavekontrolden/tree/master/dictionaries/da_DK/oxt-files, not just this pinned wooorm commit), not something wooorm introduced or that a newer pin would fix. Three are straightforward: `"A/S"`, `"c/o"`, `"I/S"` each contain an unescaped `/` inside a quoted abbreviation, read by any standard Hunspell-format parser as introducing a (here nonsensical) flag list; fixed by escaping the slash per Hunspell's own dic-format convention (`A\/S`, `c\/o`, `I\/S`), which round-trips to the exact same word, just parseable. The fourth,
+`"FedEx/9 ph:https://denstoredanske.lex.dk/FedEx"Fedkrog/54,9`, looks like two entries (a "FedEx" entry with a phonetic-hint field, and an unrelated "Fedkrog" entry) concatenated without a line break by whatever produced this release -- ambiguous to reconstruct correctly, so it was deleted outright rather than guessed at (the dic's leading word-count line was decremented from 173515 to 173514 to match). No other changes; every other one of the 173,514 remaining entries, and the entire .aff file, is byte-for-byte identical to upstream.
+
+Reviewed: 2026-08-13

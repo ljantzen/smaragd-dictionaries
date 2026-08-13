@@ -4,7 +4,7 @@ Hunspell dictionaries downloaded on request by [smaragd](https://github.com/ljan
 
 The files under each language subdirectory here (`en_US/`, `en_GB/`, `nb_NO/`,
 `nn_NO/`, `ka_GE/`, `lt_LT/`, `ru_RU/`, `fa_IR/`, `ie/`, `tk_TM/`, `fr_FR/`,
-`es_ES/`, `pt_BR/`, `pt_PT/`, `it_IT/`) are **independent,
+`es_ES/`, `pt_BR/`, `pt_PT/`, `it_IT/`, `sv_SE/`, `da_DK/`) are **independent,
 separately licensed works** — third-party Hunspell dictionaries, redistributed
 here on their own terms, not part of smaragd's own GPL-3.0-or-later source.
 Nothing about being checked into this repository, or being downloaded

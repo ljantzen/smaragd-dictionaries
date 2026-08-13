@@ -1,0 +1,14 @@
+Original source: https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/sv
+Upstream npm package: dictionary-sv (part of the wooorm/dictionaries project, which normalizes/packages Hunspell dictionaries from various upstream sources)
+Further upstream: Göran Andersson's "Swedish Dictionary for Spell Checking" (goran@init.se)
+Pinned commit: 8cfea406b505e4d7df52d5a19bce525df98c54ab
+
+Files: index.aff -> sv_SE.aff, index.dic -> sv_SE.dic (renamed on import only, byte content unchanged)
+
+License: LGPL-3.0-only, per wooorm/dictionaries' own package.json ("LGPL-3.0") -- corroborated directly by this dictionary's own bundled LICENSE text ("made available subject to the terms of GNU Lesser General Public License Version 3"), with no "or any later version" clause found in the per-file grant. A single named copyright holder, no freely-selectable multi-license scheme like several other entries in this catalog. Redistributed here as a genuinely separate, unmodified data file -- LGPL's own linking exception is if anything more permissive than GPL's mere-aggregation allowance for this kind of unmodified, un-linked redistribution.
+
+Copyright: Copyright (C) 2003-19 Göran Andersson <goran@init.se>. Full text in LICENSE.
+
+Modifications: None -- byte-identical to upstream at the pinned commit (see sha256 in the smaragd repo's dictionaries/catalog.json: https://github.com/ljantzen/smaragd/blob/main/dictionaries/catalog.json).
+
+Reviewed: 2026-08-13
