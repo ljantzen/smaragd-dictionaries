@@ -1,0 +1,14 @@
+Original source: https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/en-GB
+Upstream npm package: dictionary-en-gb (part of the wooorm/dictionaries project, which normalizes/packages Hunspell dictionaries from various upstream sources -- see that package's own readme.md for the further upstream origin)
+Further upstream: wordlist.aspell.net / SCOWL (Kevin Atkinson), same project as en_US -- this is the "-ise" spelling variant, the standard British form
+Pinned commit: 8cfea406b505e4d7df52d5a19bce525df98c54ab
+
+Files: index.aff -> en_GB.aff, index.dic -> en_GB.dic (renamed on import only, byte content unchanged)
+
+License: (MIT AND BSD), per wooorm/dictionaries' own package.json SPDX expression -- corroborated directly by this dictionary's own bundled LICENSE text, which is the same SCOWL/VarCon README used by en_US in this catalog (Kevin Atkinson's permissive word-list grant plus the Ispell-derived BSD-style affix file). The .aff file here is in fact byte-identical to en_US.aff -- SCOWL/VarCon shares its affix rules across English locale variants, only the word list itself differs.
+
+Copyright: Copyright 2000-2016 by Kevin Atkinson (SCOWL word list); Copyright 1993, Geoff Kuenning (Ispell affix file, BSD-style); Copyright 2016 by Benjamin Titze (VarCon locale variants). Full attribution chain in LICENSE.
+
+Modifications: None -- byte-identical to upstream at the pinned commit (see sha256 in the smaragd repo's dictionaries/catalog.json: https://github.com/ljantzen/smaragd/blob/main/dictionaries/catalog.json).
+
+Reviewed: 2026-08-13
