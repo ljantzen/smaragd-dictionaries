@@ -1,0 +1,13 @@
+Original source: https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/nn
+Upstream npm package: dictionary-nn (part of the wooorm/dictionaries project, which normalizes/packages Hunspell dictionaries from various upstream sources -- see that package's own readme.md for the further upstream origin)
+Pinned commit: 8cfea406b505e4d7df52d5a19bce525df98c54ab
+
+Files: index.aff -> nn_NO.aff, index.dic -> nn_NO.dic (renamed on import only, byte content unchanged)
+
+License: GPL-2.0-only -- LICENSE in this directory is the verbatim GNU GPL v2 license text (reused from nb_NO/LICENSE in this same repo: both dictionaries share the identical upstream attribution stub below, and wooorm/dictionaries' own package.json for both packages declares plain "GPL-2.0", not "-or-later"). No per-file "or any later version" grant was found anywhere upstream. Redistributed here as a genuinely separate, unmodified data file under GPLv2's own "mere aggregation" allowance (GPLv2 section on aggregation with a volume of a storage or distribution medium) -- not combined or linked into smaragd's own GPL-3.0-or-later source or binary, or into anything else.
+
+Copyright: Not explicitly stated beyond the upstream attribution stub: "Generated from the spell-norwegian source v2.2", author "The spell-norwegian project, <https://alioth.debian.org/projects/spell-norwegian/>" -- the exact same origin/publisher as nb_NO (this dictionary's Bokmål sibling from the same upstream project, already reviewed in nb_NO/SOURCE), just the Nynorsk variant.
+
+Modifications: None -- byte-identical to upstream at the pinned commit (see sha256 in the smaragd repo's dictionaries/catalog.json: https://github.com/ljantzen/smaragd/blob/main/dictionaries/catalog.json).
+
+Reviewed: 2026-08-13
