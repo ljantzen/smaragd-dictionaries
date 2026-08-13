@@ -1,0 +1,14 @@
+Original source: https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/pl
+Upstream npm package: dictionary-pl (part of the wooorm/dictionaries project, which normalizes/packages Hunspell dictionaries from various upstream sources)
+Further upstream: Polish Native Lang Project / pl.openoffice.org, dictionary maintained by Marek Futrega
+Pinned commit: 8cfea406b505e4d7df52d5a19bce525df98c54ab
+
+Files: index.aff -> pl_PL.aff, index.dic -> pl_PL.dic (renamed on import only, byte content unchanged)
+
+License: (GPL-3.0 OR LGPL-3.0 OR MPL-2.0), per wooorm/dictionaries' own package.json SPDX expression -- corroborated by this dictionary's own bundled LICENSE text ("licensed under GPL, LGPL, MPL (Mozilla Public License) and Creative Commons ShareAlike licenses"), freely selectable. Recorded here as MPL-2.0 -- fully permissive weak-copyleft, sidesteps the GPL/LGPL version question entirely, same reasoning already used for fr_FR in this catalog.
+
+Copyright: Dictionary maintainer Marek Futrega (spellchecker); corrections by Marcin Miłkowski. Full text in LICENSE (this bundled file also covers the thesaurus and hyphenation components smaragd doesn't use -- only the spellchecker .aff/.dic pair is redistributed here).
+
+Modifications: None -- byte-identical to upstream at the pinned commit (see sha256 in the smaragd repo's dictionaries/catalog.json: https://github.com/ljantzen/smaragd/blob/main/dictionaries/catalog.json).
+
+Reviewed: 2026-08-13

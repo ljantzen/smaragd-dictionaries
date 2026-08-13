@@ -1,0 +1,14 @@
+Original source: https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/nl
+Upstream npm package: dictionary-nl (part of the wooorm/dictionaries project, which normalizes/packages Hunspell dictionaries from various upstream sources)
+Further upstream: OpenTaal (https://opentaal.org), https://github.com/OpenTaal/opentaal-hunspell
+Pinned commit: 8cfea406b505e4d7df52d5a19bce525df98c54ab
+
+Files: index.aff -> nl_NL.aff, index.dic -> nl_NL.dic (renamed on import only, byte content unchanged)
+
+License: (BSD-3-Clause OR CC-BY-3.0), per wooorm/dictionaries' own package.json SPDX expression -- corroborated directly by this dictionary's own bundled LICENSE.txt text ("Om zo groot mogelijk (her)gebruik mogelijk te maken... Kies een of beide licenties die voor u het meest van toepassing is" / "To enable the greatest possible reuse... Choose one or both licenses that apply best to you" -- Revised BSD License and/or CC BY 3.0). Freely selectable. Recorded here as BSD-3-Clause -- fully permissive, no copyleft question at all, same reasoning as en_US/en_GB in this catalog.
+
+Copyright: © 2020 OpenTaal (Simon Brouwer, Sander van Geloven); © 2006-2011 OpenTaal (Ruud Baars, Simon Brouwer); © 2001-2005 Simon Brouwer and others; © 1996 Nederlandstalige TeX Gebruikersgroep. Full attribution chain in LICENSE.
+
+Modifications: None -- byte-identical to upstream at the pinned commit (see sha256 in the smaragd repo's dictionaries/catalog.json: https://github.com/ljantzen/smaragd/blob/main/dictionaries/catalog.json).
+
+Reviewed: 2026-08-13
